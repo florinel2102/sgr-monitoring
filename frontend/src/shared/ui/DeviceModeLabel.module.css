@@ -1,0 +1,25 @@
+.mode {
+  justify-self: start;
+  padding: 0.225rem 0.6rem;
+  border-radius: 1rem;
+  background: #edf2ed;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.mode[data-mode='active'] {
+  background: var(--accent-background);
+  color: var(--accent);
+}
+
+.mode[data-mode='maintenance'] {
+  background: #fff0d6;
+  color: #75490e;
+}
+
+.mode[data-mode='incident'] {
+  background: #fbe8e6;
+  color: #932a27;
+}

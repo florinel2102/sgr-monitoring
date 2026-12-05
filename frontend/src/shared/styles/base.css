@@ -1,0 +1,29 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #17241d;
+  background: #f6f7f3;
+  font-synthesis: none;
+  --surface: #fff;
+  --border: #dce5dc;
+  --muted: #526457;
+  --accent: #216247;
+  --accent-background: #e6f3eb;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
